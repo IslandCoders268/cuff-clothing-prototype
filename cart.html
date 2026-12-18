@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cruff Clothing - Cart</title><link rel="stylesheet" href="css/styles.css"></head>
+<body data-page="cart"><div id="site-header"></div>
+<main class="wrap">
+  <h2>Cart and checkout</h2>
+  <div id="checkout" class="two">
+    <div><div class="box" id="lines"></div></div>
+    <div>
+      <div class="box sum" id="sum"></div>
+      <form class="box" id="form" novalidate>
+        <div class="field"><label>Full name *</label><input name="name" autocomplete="name"></div>
+        <div class="field"><label>Email *</label><input name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label>Phone *</label><input name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label>Country</label><select name="country" id="country"></select></div>
+        <div class="field"><label>Delivery address *</label><textarea name="address" rows="3"></textarea></div>
+        <div class="field"><label>Delivery method</label>
+          <select name="method"><option>Deliver to my address</option><option>Collect from local shipping agent (Antigua)</option></select></div>
+        <div class="field"><label>Payment</label><select disabled><option>Card / local options: to be decided</option></select></div>
+        <div class="err" id="form-err"></div>
+        <button class="primary" id="place" type="submit">Place order (no payment taken)</button>
+      </form>
+    </div>
+  </div>
+  <div id="done" class="box" hidden><h3>Order placed</h3><p>Your order number is <b id="done-no"></b>. Save it to track your order.</p></div>
+  <div class="box"><h3>Track an order</h3>
+    <div class="toolbar"><input id="track-no" placeholder="Order number, e.g. CRF-AB12CD" style="max-width:260px;padding:.45rem"><button id="track-go">Track</button></div>
+    <div id="track-out"></div></div>
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script><script src="js/app.js"></script></body></html>
